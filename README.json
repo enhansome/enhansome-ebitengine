@@ -44,7 +44,7 @@
             "open_issues": 8,
             "owner": "yohamta0",
             "repo": "donburi-ecs",
-            "stars": 406,
+            "stars": 407,
             "topics": [
               "ebitengine",
               "ecs",
@@ -503,7 +503,7 @@
             "id": 1368387847,
             "language": "Go",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-27T10:32:11Z",
+            "last_commit": "2026-11-28T17:43:20Z",
             "open_issues": 0,
             "owner": "worldiety",
             "repo": "gift",
@@ -1876,7 +1876,7 @@
             "open_issues": 97,
             "owner": "d5",
             "repo": "tengo",
-            "stars": 3849,
+            "stars": 3850,
             "topics": [
               "compiler",
               "embedded-language",
@@ -1958,11 +1958,11 @@
             "id": 37511821,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-27T09:05:45Z",
-            "open_issues": 20,
+            "last_commit": "2026-11-28T14:00:16Z",
+            "open_issues": 19,
             "owner": "xtaci",
             "repo": "kcp-go",
-            "stars": 4554,
+            "stars": 4553,
             "topics": [
               "automatic-repeat-request",
               "forward-error-correction",
@@ -2167,7 +2167,7 @@
             "open_issues": 75,
             "owner": "OpenDiablo2",
             "repo": "OpenDiablo2",
-            "stars": 11111,
+            "stars": 11110,
             "topics": [
               "2d",
               "arpg",
@@ -2256,7 +2256,7 @@
             "id": 324191722,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T21:40:21Z",
+            "last_commit": "2026-11-28T20:31:51Z",
             "open_issues": 12,
             "owner": "divVerent",
             "repo": "aaaaxy",
@@ -2393,7 +2393,7 @@
             "open_issues": 0,
             "owner": "mevdschee",
             "repo": "ebiten-mines",
-            "stars": 44,
+            "stars": 45,
             "topics": [
               "2d-game",
               "ebiten",
@@ -2717,7 +2717,7 @@
             "open_issues": 1,
             "owner": "mirusu400",
             "repo": "aram-emu",
-            "stars": 11,
+            "stars": 12,
             "topics": [
               "arm",
               "emulator",
@@ -3790,7 +3790,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:59:46.336Z",
+    "last_updated": "2026-11-29T03:05:58.274Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Ebitengine frameworks, libraries and software ",
