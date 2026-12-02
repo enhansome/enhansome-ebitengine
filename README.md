@@ -4,7 +4,7 @@
 
 A curated list of awesome Ebitengine frameworks, libraries and software
 
-[Ebitengine](https://github.com/hajimehoshi/ebiten) ⭐ 13,677 | 🐛 294 | 🌐 Go | 📅 2026-11-30 is an open source game library for the Go programming language. Ebitengine's simple API allows you to quickly and easily develop 2D games that can be deployed across multiple platforms. Ebitengine is made by [Hajime Hoshi](https://github.com/hajimehoshi).
+[Ebitengine](https://github.com/hajimehoshi/ebiten) ⭐ 13,678 | 🐛 290 | 🌐 Go | 📅 2026-12-02 is an open source game library for the Go programming language. Ebitengine's simple API allows you to quickly and easily develop 2D games that can be deployed across multiple platforms. Ebitengine is made by [Hajime Hoshi](https://github.com/hajimehoshi).
 
 ### Contributing
 
@@ -36,10 +36,10 @@ If you see a package or project here that is no longer maintained or is not a go
 
 <a href="#contents"><img src="https://user-images.githubusercontent.com/19890545/150034365-6561ab71-5cb4-466f-996c-ae4204ef7c12.png" alt="back" title="back" width="16px"/></a> *Various architectural patterns and approaches to game design*
 
-* [looplab-fsm](https://github.com/looplab/fsm) ⭐ 3,428 | 🐛 29 | 🌐 Go | 📅 2026-08-27 - A Finite State Machine for Go.
+* [looplab-fsm](https://github.com/looplab/fsm) ⭐ 3,430 | 🐛 29 | 🌐 Go | 📅 2026-08-27 - A Finite State Machine for Go.
 * [donburi](https://github.com/yohamta/donburi) ⭐ 407 | 🐛 8 | 🌐 Go | 📅 2026-05-17 - Just another Entity Component System library for Ebitengine.
-* [ark](https://github.com/mlange-42/ark) ⭐ 313 | 🐛 9 | 🌐 Go | 📅 2026-11-17 - An archetype-based Entity Component System for Go.
-* [unitoftime-ecs](https://github.com/unitoftime/ecs) ⭐ 151 | 🐛 0 | 🌐 Go | 📅 2026-11-06 - A simple and generic ECS implementation in Go.
+* [ark](https://github.com/mlange-42/ark) ⭐ 313 | 🐛 9 | 🌐 Go | 📅 2026-12-01 - An archetype-based Entity Component System for Go.
+* [unitoftime-ecs](https://github.com/unitoftime/ecs) ⭐ 152 | 🐛 0 | 🌐 Go | 📅 2026-11-06 - A simple and generic ECS implementation in Go.
 * [mizu](https://github.com/sedyh/mizu) ⭐ 95 | 🐛 6 | 🌐 Go | 📅 2023-04-02 - Entity Component System framework for Ebitengine.
 * [pi](https://github.com/elgopher/pi) ⭐ 72 | 🐛 4 | 🌐 Go | 📅 2026-10-12 - Game engine for creating retro games for modern computers. Inspired by Pico-8 and powered by Ebitengine.
 * [stagehand](https://github.com/joelschutz/stagehand) ⭐ 48 | 🐛 2 | 🌐 Go | 📅 2024-11-05 - The only scene manager you will ever need for Ebitengine.
@@ -60,7 +60,7 @@ If you see a package or project here that is no longer maintained or is not a go
 * [ebitenui](https://github.com/ebitenui/ebitenui) ⭐ 948 | 🐛 78 | 🌐 Go | 📅 2026-11-30 - A user interface engine and widget library for Ebitengine.
 * [furex](https://github.com/yohamta/furex) ⭐ 171 | 🐛 8 | 🌐 Go | 📅 2026-11-22 - A simple UI framework with a subset of flexbox layout specification.
 * [ebiten-imgui](https://github.com/gabstv/ebiten-imgui) ⭐ 140 | 🐛 6 | 🌐 Go | 📅 2023-10-31 - Dear ImGui renderer for Ebitengine.
-* [worldiety/gift](https://github.com/worldiety/gift) ⭐ 18 | 🐛 0 | 🌐 Go | 📅 2026-11-28 - Declarative UI toolkit for Go: SwiftUI-style views, typed state and GPU rendering with Ebitengine, without a browser or WebView.
+* [worldiety/gift](https://github.com/worldiety/gift) ⭐ 18 | 🐛 1 | 🌐 Go | 📅 2026-12-02 - Declarative UI toolkit for Go: SwiftUI-style views, typed state and GPU rendering with Ebitengine, without a browser or WebView.
 * [ultralight-ebitengine-port](https://github.com/YindSoft/ultralight-ebitengine-port) ⭐ 13 | 🐛 0 | 🌐 C | 📅 2026-05-11 - Render HTML/CSS/JS interfaces as textures in Ebitengine using Ultralight.
 * [messeji](https://codeberg.org/tslocum/etk/src/branch/main/messeji) - Text input and display widgets for Ebitengine.
 * [etk](https://codeberg.org/tslocum/etk) - Tool kit for creating graphical user interfaces.
@@ -83,13 +83,13 @@ If you see a package or project here that is no longer maintained or is not a go
 * [canvas](https://github.com/eihigh/canvas) ⭐ 23 | 🐛 4 | 🌐 Go | 📅 2022-06-26 - Cairo in Go for Ebitengine.
 * [ebitengine-graphics](https://github.com/quasilyte/ebitengine-graphics) ⭐ 21 | 🐛 2 | 🌐 Go | 📅 2026-08-17 - A library that implements graphical primitives like Sprite, Line, Rect, etc.
 * [anim](https://github.com/setanarut/anim) ⭐ 20 | 🐛 0 | 🌐 Go | 📅 2025-03-16 - An animation player for Ebitengine.
-* [shapes](https://github.com/erparts/go-shapes) ⭐ 20 | 🐛 4 | 🌐 Go | 📅 2026-11-30 — A lightweight Ebitengine package for drawing common 2D shapes and simple effects.
+* [shapes](https://github.com/erparts/go-shapes) ⭐ 20 | 🐛 4 | 🌐 Go | 📅 2026-12-02 — A lightweight Ebitengine package for drawing common 2D shapes and simple effects.
 * [willow](https://github.com/devthicket/willow) ⭐ 12 | 🐛 0 | 🌐 Go | 📅 2026-10-17 - A display-tree 2D rendering layer for Ebitengine with batching, cameras, culling, and hit detection. Inspired by Starling and PixiJS, with a focus on performance.
 * [bitsweetfont](https://github.com/quasilyte/bitsweetfont) ⭐ 9 | 🐛 0 | 🌐 Go | 📅 2026-11-27 - A plug-and-play `font.Face` that has limited language support, but has multiple sizes
 * [aseprite](https://github.com/setanarut/aseprite) ⭐ 5 | 🐛 0 | 🌐 Go | 📅 2026-02-16 - Aseprite file parser, supports layers, tags, slices, flags, cels and more.
 * [ebitsvg](https://github.com/sagelyone/ebitsvg) ⭐ 5 | 🐛 0 | 🌐 Go | 📅 2026-10-01 - A library for drawing sharp SVG images in Ebitengine without rasterizing them every frame.
 * [aseplayer](https://github.com/setanarut/aseplayer) ⭐ 3 | 🐛 0 | 🌐 Go | 📅 2026-02-12 - Aseprite animation player for Ebitengine.
-* [kinescope](https://github.com/shpaker/kinescope) ⭐ 1 | 🐛 0 | 🌐 Go | 📅 2026-10-12 - The picture of an old tube TV: scanlines, phosphor mask, glow, afterglow, bulging glass and the flaws of a worn set, with an online lab.
+* [kinescope](https://github.com/shpaker/kinescope) ⭐ 2 | 🐛 0 | 🌐 Go | 📅 2026-10-12 - The picture of an old tube TV: scanlines, phosphor mask, glow, afterglow, bulging glass and the flaws of a worn set, with an online lab.
 
 ### Video
 
@@ -97,8 +97,8 @@ If you see a package or project here that is no longer maintained or is not a go
 
 * [mpeg](https://github.com/gen2brain/mpeg) ⭐ 179 | 🐛 0 | 🌐 Go | 📅 2026-11-11 - A MPEG-1 video decoder, MP2 audio decoder and MPEG-PS demuxer in pure Go.
 * [reisen](https://github.com/zergon321/reisen) ⚠️ Archived - A simple library to extract video and audio frames from media containers (based on libav).
-* [go-avebi](https://github.com/bstkhq/go-avebi) ⭐ 2 | 🐛 1 | 🌐 Go | 📅 2026-12-01 - Video and live-stream playback for Ebitengine, powered by FFmpeg.
-* [go-ffmpeg-ffi](https://github.com/bstkhq/go-ffmpeg-ffi) ⭐ 2 | 🐛 3 | 🌐 Go | 📅 2026-12-01 - Cross-platform Go bindings for dynamically loaded FFmpeg libraries, built with PureGo.
+* [go-avebi](https://github.com/bstkhq/go-avebi) ⭐ 2 | 🐛 0 | 🌐 Go | 📅 2026-12-02 - Video and live-stream playback for Ebitengine, powered by FFmpeg.
+* [go-ffmpeg-ffi](https://github.com/bstkhq/go-ffmpeg-ffi) ⭐ 2 | 🐛 2 | 🌐 Go | 📅 2026-12-01 - Cross-platform Go bindings for dynamically loaded FFmpeg libraries, built with PureGo.
 
 ### Audio
 
@@ -111,7 +111,7 @@ If you see a package or project here that is no longer maintained or is not a go
 
 <a href="#contents"><img src="https://user-images.githubusercontent.com/19890545/150034365-6561ab71-5cb4-466f-996c-ae4204ef7c12.png" alt="back" title="back" width="16px"/></a> *Rigid-body dynamics, collision detection and resolution*
 
-* [resolv](https://github.com/SolarLune/resolv) ⭐ 538 | 🐛 9 | 🌐 Go | 📅 2024-12-19 - 2D collision detection and resolution library.
+* [resolv](https://github.com/SolarLune/resolv) ⭐ 539 | 🐛 9 | 🌐 Go | 📅 2024-12-19 - 2D collision detection and resolution library.
 * [cp](https://github.com/jakecoffman/cp) ⭐ 403 | 🐛 2 | 🌐 Go | 📅 2025-12-26 - A 2D rigid body physics library - Chipmunk2D, ported to Go.
 * [physix-go](https://github.com/rudransh61/Physix-go) ⭐ 240 | 🐛 5 | 🌐 Go | 📅 2026-03-21 - A simple physics engine in Golang.
 * [box2d-go](https://github.com/oliverbestmann/box2d-go) ⭐ 28 | 🐛 0 | 🌐 Go | 📅 2026-10-20 - A Go port of Box2D v3 physics library.
@@ -170,7 +170,7 @@ If you see a package or project here that is no longer maintained or is not a go
 
 <a href="#contents"><img src="https://user-images.githubusercontent.com/19890545/150034365-6561ab71-5cb4-466f-996c-ae4204ef7c12.png" alt="back" title="back" width="16px"/></a> *Input and output across platforms*
 
-* [clipboard](https://github.com/golang-design/clipboard) ⭐ 868 | 🐛 1 | 🌐 Go | 📅 2026-09-26 - Cross platform (MacOS/Linux/Windows/Android/iOS) clipboard package in Go.
+* [clipboard](https://github.com/golang-design/clipboard) ⭐ 869 | 🐛 1 | 🌐 Go | 📅 2026-09-26 - Cross platform (MacOS/Linux/Windows/Android/iOS) clipboard package in Go.
 * [ebitengine-input](https://github.com/quasilyte/ebitengine-input) ⭐ 100 | 🐛 14 | 🌐 Go | 📅 2026-06-16 - A Godot-inspired action input handling system for Ebitengine.
 * [kibodo](https://codeberg.org/tslocum/etk/src/branch/main/kibodo) - On-screen keyboard widget for Ebitengine.
 
@@ -187,7 +187,7 @@ If you see a package or project here that is no longer maintained or is not a go
 * [open-diablo-2](https://github.com/OpenDiablo2/OpenDiablo2) ⚠️ Archived - An ARPG game engine in the same vein of the 2000's games, and supports playing Diablo 2.
 * [worldwide](https://github.com/pokemium/worldwide) ⚠️ Archived - A toy GameBoy Color emulator written in golang.
 * [roboden-game](https://github.com/quasilyte/roboden-game) ⭐ 488 | 🐛 8 | 🌐 Go | 📅 2024-06-02 - An indirect control real-time strategy game about robot colonies.
-* [aaaaxy](https://github.com/divVerent/aaaaxy) ⭐ 306 | 🐛 9 | 🌐 Go | 📅 2026-12-01 - A nonlinear 2D puzzle platformer taking place in non-Euclidean geometry.
+* [aaaaxy](https://github.com/divVerent/aaaaxy) ⭐ 307 | 🐛 9 | 🌐 Go | 📅 2026-12-02 - A nonlinear 2D puzzle platformer taking place in non-Euclidean geometry.
 * [go-inovation](https://github.com/hajimehoshi/go-inovation) ⭐ 127 | 🐛 2 | 🌐 Go | 📅 2026-04-25 - Port of "INO VATION! 2007". You are a wild boar. Collect the three sacred treasures!
 * [arkanoid-go](https://github.com/x-hgg-x/arkanoid-go) ⭐ 86 | 🐛 0 | 🌐 Go | 📅 2026-07-07 - Arkanoid game in Go using Ebitengine game engine with ECS.
 * [gosol](https://github.com/oddstream/gosol) ⭐ 53 | 🐛 5 | 🌐 Go | 📅 2023-03-18 - Polymorphic solitaire engine in Go+Ebitengine.
@@ -205,7 +205,7 @@ If you see a package or project here that is no longer maintained or is not a go
 * [escort-mission](https://github.com/sinisterstuf/escort-mission) ⭐ 16 | 🐛 4 | 🌐 Go | 📅 2025-10-24 - Follow a dog through a post-apocalytpic wasteland full of zombies.
 * [mini-tanks](https://github.com/DTLP/mini_tanks) ⭐ 14 | 🐛 0 | 🌐 Go | 📅 2026-08-13 - Fight enemy tanks and defend your base.
 * [sokoban-go](https://github.com/x-hgg-x/sokoban-go) ⭐ 13 | 🐛 0 | 🌐 Go | 📅 2026-07-08 - Sokoban game in Go using Ebitengine game engine with ECS.
-* [aram-emu](https://github.com/mirusu400/aram-emu) ⭐ 12 | 🐛 1 | 🌐 Go | 📅 2026-11-30 - An emulator for Korean feature-phone software, the small games and apps that ran on 2000s WIPI handsets.
+* [aram-emu](https://github.com/mirusu400/aram-emu) ⭐ 12 | 🐛 1 | 🌐 Go | 📅 2026-12-02 - An emulator for Korean feature-phone software, the small games and apps that ran on 2000s WIPI handsets.
 * [assemblox](https://github.com/quasilyte/gmtk2023) ⭐ 10 | 🐛 1 | 🌐 Go | 📅 2023-09-18 - A 2D real-time strategy game made for a GMTK2023 game jam.
 * [mag](https://github.com/kettek/ebijam22) ⭐ 10 | 🐛 7 | 🌐 Go | 📅 2022-07-20 - Defend the embryonic core from the onslaught of magnetic robottos.
 * [kuronan-dash](https://github.com/kemokemo/kuronan-dash) ⭐ 10 | 🐛 2 | 🌐 Go | 📅 2026-03-30 - Doujin game "Kuronan Dash" from the comic "Nekomusume Doujinshi".
@@ -258,7 +258,7 @@ If you see a package or project here that is no longer maintained or is not a go
 * [sketchy](https://github.com/aldernero/sketchy) ⭐ 108 | 🐛 0 | 🌐 Go | 📅 2026-08-16 - A framework for creating generative art in Go.
 * [ebiten-bunny-mark](https://github.com/sedyh/ebiten-bunny-mark) ⭐ 29 | 🐛 2 | 🌐 Go | 📅 2022-06-22 - An implementation of the popular graphics benchmark written on Ebitengine.
 * [kageviewer](https://github.com/TLINDEN/kageviewer) ⚠️ Archived - A CLI tool to run, view and test Kage shaders.
-* [gozen](https://github.com/nao1215/gozen) ⭐ 5 | 🐛 7 | 🌐 Go | 📅 2026-11-29 - A no-code toolkit for making 2D RPGs, visual novels and strategy games from YAML and assets.
+* [gozen](https://github.com/nao1215/gozen) ⭐ 6 | 🐛 7 | 🌐 Go | 📅 2026-12-02 - A no-code toolkit for making 2D RPGs, visual novels and strategy games from YAML and assets.
 * [kagei](https://github.com/MatusOllah/kagei) ⭐ 4 | 🐛 0 | 🌐 Go | 📅 2025-06-03 - A CLI tool for testing Kage shaders.
 * [luluka](https://github.com/Tsukumogami-Software/luluka) ⚠️ Archived - A CLI tool to preview Kage shaders, with support for PNG textures and uniform values defined in YAML.
 * [turtle](https://github.com/gary23b/turtle) ⭐ 3 | 🐛 0 | 🌐 Go | 📅 2025-02-27 - Turtle graphics. Teach Golang programming with instant visual feedback.
@@ -274,4 +274,4 @@ If you see a package or project here that is no longer maintained or is not a go
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
